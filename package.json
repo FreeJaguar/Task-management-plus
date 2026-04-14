@@ -1,0 +1,26 @@
+{
+  "name": "task-management-plus",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm run prisma:generate && next dev",
+    "build": "npm run prisma:generate && next build",
+    "start": "next start",
+    "lint": "next lint",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev",
+    "prisma:seed": "tsx prisma/seed.ts",
+    "postinstall": "npm run prisma:generate"
+  },
+  "dependencies": {
+    "next": "^15.2.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "prisma": "^6.4.1",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}
